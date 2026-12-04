@@ -1,10 +1,10 @@
 # GAG2Guide — Grow a Garden 2 Guide
 
 Unofficial fan guide for Roblox's Grow a Garden 2: **codes / pets / mutations / weather / eggs / crops / gear / guide**.
-Live: https://outhsics.github.io/gag2guide/
+Live: https://garden.ourship.win/
 
 ## Stack
-Next.js 14 (App Router, `output: export`) → GitHub Pages (gh-pages branch, basePath `/gag2guide`).
+Next.js 14 (App Router, `output: export`) → GitHub Pages (gh-pages branch, custom domain at the root path).
 
 ## Develop
 ```bash
