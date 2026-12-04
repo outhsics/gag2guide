@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://outhsics.github.io/gag2guide/sitemap.xml
+Sitemap: https://garden.ourship.win/sitemap.xml
